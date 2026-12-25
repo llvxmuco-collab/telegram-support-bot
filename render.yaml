@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: telegram-support-backend
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: BACKEND_BEARER_TOKEN
+        generateValue: true
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_BASE_URL
+        value: https://api.openai.com/v1
+      - key: AI_MODEL
+        sync: false
+      - key: BUSINESS_NAME
+        value: İşletme Destek Ekibi

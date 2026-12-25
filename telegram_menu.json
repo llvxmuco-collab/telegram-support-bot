@@ -1,0 +1,77 @@
+{
+  "title": "Telegram Müşteri Destek Menüsü",
+  "layout": "two_column_keyboard",
+  "rows": [
+    [
+      {
+        "label": "Sorgu Paneli",
+        "type": "message",
+        "text": "Sorgu paneline erişmek istiyorum.",
+        "url": null
+      },
+      {
+        "label": "Yönetici İletişim",
+        "type": "url",
+        "text": "Yöneticiyle Telegram üzerinden iletişime geç.",
+        "url": "https://t.me/lkartel7"
+      }
+    ],
+    [
+      {
+        "label": "Sorgu Botu",
+        "type": "message",
+        "text": "Sorgu botunu kullanmak istiyorum.",
+        "url": null
+      },
+      {
+        "label": "Ödeme ve Fatura",
+        "type": "message",
+        "text": "Ödeme ve fatura işlemleri hakkında bilgi almak istiyorum.",
+        "url": null
+      }
+    ],
+    [
+      {
+        "label": "İşlem Takibi",
+        "type": "message",
+        "text": "İşlemimi takip etmek istiyorum.",
+        "url": null
+      },
+      {
+        "label": "Gruba Katıl",
+        "type": "url",
+        "text": "Telegram kanalına katıl.",
+        "url": "https://t.me/siberkartell"
+      }
+    ],
+    [
+      {
+        "label": "İade / İptal",
+        "type": "message",
+        "text": "İade veya iptal hakkında bilgi almak istiyorum.",
+        "url": null
+      },
+      {
+        "label": "Teknik Destek",
+        "type": "message",
+        "text": "Teknik destek almak istiyorum.",
+        "url": null
+      }
+    ],
+    [
+      {
+        "label": "Şikâyet / Öneri",
+        "type": "message",
+        "text": "Şikâyet veya öneri iletmek istiyorum.",
+        "url": null
+      },
+      {
+        "label": "Canlı Temsilci",
+        "type": "message",
+        "text": "Canlı temsilciyle görüşmek istiyorum.",
+        "url": null
+      }
+    ]
+  ],
+  "note": "Yönetici İletişim doğrudan https://t.me/lkartel7 adresini, Gruba Katıl ise https://t.me/siberkartell adresini açar. Telegram entegrasyonunda bu iki öğe URL/inline buton olarak uygulanmalıdır."
+}

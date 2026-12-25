@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Sorgu Paneli",
+    "prompt": "Sorgu paneline erişmek istiyorum. Doğrulanmış panel bağlantısını veya kullanım adımlarını paylaş."
+  },
+  {
+    "label": "Yönetici İletişim",
+    "prompt": "Yöneticiyle iletişim kurmak istiyorum. Yalnızca doğrulanmış yönetici iletişim kanalını paylaş."
+  },
+  {
+    "label": "Sorgu Botu",
+    "prompt": "Sorgu botunu kullanmak istiyorum. Sorgu yapma adımlarını anlat."
+  },
+  {
+    "label": "Ödeme ve Fatura",
+    "prompt": "Ödeme ve fatura işlemleri hakkında bilgi almak istiyorum."
+  },
+  {
+    "label": "İşlem Takibi",
+    "prompt": "Siparişimi veya işlemimi nasıl takip edebilirim?"
+  },
+  {
+    "label": "Gruba Katıl",
+    "prompt": "Resmî Telegram grubuna katılmak istiyorum. Doğrulanmış grup davet bağlantısını paylaş."
+  },
+  {
+    "label": "İade / İptal",
+    "prompt": "İade veya iptal sürecini öğrenmek istiyorum."
+  },
+  {
+    "label": "Teknik Destek",
+    "prompt": "Teknik bir sorun yaşıyorum."
+  },
+  {
+    "label": "Şikâyet / Öneri",
+    "prompt": "Şikâyet veya öneri iletmek istiyorum."
+  },
+  {
+    "label": "Canlı Temsilci",
+    "prompt": "Canlı bir müşteri temsilcisiyle görüşmek istiyorum."
+  }
+]
